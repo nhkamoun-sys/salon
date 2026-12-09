@@ -9,12 +9,15 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+         <!-- BANDEAU en haut de la page (message d'accueil) -->
             <p class="topbar">Un moment pour vous · Beauté, soin & élégance</p>
-
+         <!-- EN-TÊTE : logo à gauche, menu au centre, bouton à droite -->
         <header>
             <div class="wrap nav">
                 <a class="brand" href="#accueil">ÉCLAT<small>STUDIO COIFFURE</small></a>
+                <!-- Bouton ☰ (visible seulement sur mobile) -->
                 <button class="menu-toggle" id="menuToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">☰</button>
+                <!-- Menu de navigation au centre (liste de liens) -->
                 <nav class="navlinks" id="menu" aria-label="Navigation principale">
                     <ul>
                         <li><a href="#accueil">Accueil</a></li>
@@ -37,9 +40,11 @@
 
         <main>
 
+            <!-- ACCUEIL : texte à gauche, photo à droite -->
             <section class="hero" id="accueil">
                 <div class="wrap hero-grid">
 
+                    <!-- Texte d'accueil à gauche (titre, paragraphe, bouton) -->
                     <div class="hero-copy">
                         <span class="eyebrow">Salon de coiffure · Bien-être</span>
                         <h1>Révélez votre<br><em>style naturel.</em></h1>
@@ -47,7 +52,7 @@
                         <a class="btn" href="#reservation">Découvrir nos disponibilités&nbsp; ↗</a>
                         <p class="hero-note">L'art du soin · Le sens du détail</p>
                     </div>
-
+                     <!-- Photo à droite avec son étiquette -->
                     <div class="hero-photo">
                         <img src="https://www.lumeesbeauty.com/assets/hero-salon-vXlWsx3J.jpg" alt="Intérieur élégant d'un salon de coiffure">
                         <p class="photo-label">Bienvenue chez Éclat Studio</p>
@@ -57,11 +62,14 @@
             </section>
 
 
+            <!-- LE STUDIO : photo à gauche, texte à droite -->
             <section class="section" id="studio">
                 <div class="wrap intro">
+                    <!-- Photo à gauche -->
                     <div class="intro-image">
                         <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=85" alt="Espace de coiffure avec fauteuils et miroirs, sans personnes">
                     </div>
+                    <!-- Texte à droite -->
                     <div class="intro-copy">
                         <span class="eyebrow">Notre philosophie</span>
                         <h2>La beauté se trouve dans les détails.</h2>
@@ -72,17 +80,21 @@
                 </div>
             </section>
 
-
+             <!-- PRESTATIONS : 6 cartes en grille de 3 colonnes -->
             <section class="section services" id="services">
 
                 <div class="wrap">
+                    <!-- Titre et introduction de la section Prestations -->
                     <div class="section-head">
                         <span class="eyebrow">Ce que nous proposons</span>
                         <h2>Nos prestations</h2>
                         <p>Des essentiels coiffure aux instants de soin, choisissez la prestation qui vous convient.</p>
                     </div>
+
+                <!-- Grille des 6 cartes (Grid) -->
                     <div class="service-grid">
 
+                        <!-- Carte 1 : Coupe & coiffage -->
                         <article class="service">
                             <span class="num">01 / COUPE</span>
                             <h3>Coupe & coiffage</h3>
@@ -90,6 +102,7 @@
                             <strong>À partir de 25 DT</strong>
                         </article>
 
+                        <!-- Carte 2 : Brushing -->
                         <article class="service">
                             <span class="num">02 / COIFFAGE</span>
                             <h3>Brushing</h3>
@@ -97,6 +110,7 @@
                             <strong>À partir de 18 DT</strong>
                         </article>
 
+                        <!-- Carte 3 : Coloration -->
                         <article class="service">
                             <span class="num">03 / COULEUR</span>
                             <h3>Coloration</h3>
@@ -104,6 +118,7 @@
                             <strong>À partir de 60 DT</strong>
                         </article>
 
+                        <!-- Carte 4 : Soin capillaire -->
                         <article class="service">
                             <span class="num">04 / SOIN</span>
                             <h3>Soin capillaire</h3>
@@ -111,6 +126,7 @@
                             <strong>À partir de 30 DT</strong>
                         </article>
 
+                        <!-- Carte 5 : Coiffure événement -->
                         <article class="service">
                             <span class="num">05 / FINITION</span>
                             <h3>Coiffure événement</h3>
@@ -118,6 +134,7 @@
                             <strong>À partir de 50 DT</strong>
                         </article>
 
+                         <!-- Carte 6 : Diagnostic cheveux -->
                         <article class="service">
                             <span class="num">06 / CONSEIL</span>
                             <h3>Diagnostic cheveux</h3>
@@ -129,6 +146,7 @@
             </section>
 
 
+            <!-- GALERIE : 5 photos en grille -->
             <section class="section" id="galerie">
                 <div class="wrap">
                     <div class="section-head">
@@ -136,6 +154,8 @@
                         <h2>Un espace pensé pour vous</h2>
                         <p>Une atmosphère apaisante, des matières naturelles et des gestes professionnels.</p>
                     </div>
+                    <!-- Grille des photos (Grid : 1 grande à gauche, 4 petites à droite) -->
+
                     <div class="gallery-grid">
                         <figure><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1000&q=85" alt="Décoration intérieure d'un salon de coiffure"></figure>
                         <figure><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=85" alt="Produits de soin présentés avec élégance"></figure>
@@ -146,14 +166,19 @@
                 </div>
             </section>
 
-
+            
+             <!-- TARIFS : tableau des prix (fond sombre) -->
             <section class="section pricing" id="tarifs">
                 <div class="wrap">
+
+                    <!-- Titre et introduction de la section Tarifs -->
                     <div class="section-head">
                         <span class="eyebrow">Transparence & simplicité</span>
                         <h2>Quelques repères tarifaires</h2>
                         <p>Les tarifs peuvent varier selon la longueur des cheveux et le temps nécessaire.</p>
                     </div>
+
+                    <!-- Tableau des prix (table, caption, thead, tbody) -->
                     <table class="price-table">
                         <caption>Tarifs indicatifs des prestations</caption>
 
@@ -189,10 +214,13 @@
 
                     </table>
                     
+                    <!-- Petite phrase sous le tableau -->
                     <p class="price-foot">Un devis précis vous sera proposé avant toute prestation technique.</p>
                 </div>
             </section>
+
             
+            <!-- RÉSERVATION : infos à gauche, formulaire à droite -->
             <section class="section" id="reservation">
                 <div class="wrap booking">
                     <div class="booking-info">
@@ -205,15 +233,21 @@
                             <li>✦ Un moment rien que pour vous</li>
                         </ul>
                     </div>
+
+                    <!-- Formulaire à droite (2 colonnes) --> 
                     <form class="booking-form" id="bookingForm">
+                        <!-- Champ : nom complet -->
                         <div class="field">
                             <label for="name">Nom complet</label>
                             <input id="name" name="name" autocomplete="name" placeholder="Votre nom" required>
                         </div>
+                         <!-- Champ : téléphone -->
                         <div class="field">
                             <label for="phone">Téléphone</label>
                             <input id="phone" name="phone" autocomplete="tel" type="tel" placeholder="+216 ..." required>
-                        </div><div class="field">
+                        </div>
+                        <!-- Champ : prestation (liste déroulante) -->
+                        <div class="field">
                             <label for="service">Prestation souhaitée</label>
                             <select id="service" name="service" required>
                                 <option value="">Choisir une prestation</option>
@@ -225,15 +259,19 @@
                                 <option>Diagnostic cheveux</option>
                             </select>
                         </div>
+                        <!-- Champ : date souhaitée -->
                         <div class="field">
                             <label for="date">Date souhaitée</label>
                             <input id="date" name="date" type="date" required>
                         </div>
+                        <!-- Champ : précisions (sur toute la largeur) -->
                         <div class="field full">
                             <label for="message">Précisions (facultatif)</label>
                             <textarea id="message" name="message" placeholder="Votre demande ou vos préférences..."></textarea>
                         </div>
+                        <!-- Bouton d'envoi du formulaire -->
                         <button class="btn" type="submit">Envoyer ma demande&nbsp; ↗</button>
+                         <!-- Message de confirmation (caché, affiché par script.js) -->
                         <p class="form-message" id="formMessage" role="status">Votre demande a été préparée. Pour recevoir réellement les réservations, ce formulaire doit être relié à une adresse e-mail ou à un service de réservation.</p>
                     </form>
                 </div>
@@ -243,10 +281,13 @@
 
         <footer id="contact">
             <div class="wrap">
+                <!-- Ligne du haut : logo à gauche, liens au milieu, adresse à droite -->
                 <div class="footer-main">
+                    <!-- Logo (texte) à gauche -->
                     <p class="footer-brand">
                         ÉCLAT<small>STUDIO COIFFURE</small>
                     </p>
+                    <!-- Liens au milieu (liste) -->
                     <nav class="footer-links" aria-label="Liens du pied de page">
                         <ul>
                             <li><a href="#studio">Le studio</a></li>
@@ -256,8 +297,10 @@
                             </li><li><a href="mailto:contact@eclatstudio.tn">E-mail</a></li>
                         </ul>
                     </nav>
+                    <!-- Adresse à droite -->
                     <address class="footer-address">Tunis, Tunisie<br>Adresse et horaires à personnaliser</address>
                 </div>
+                <!-- Ligne du bas : copyright à gauche, slogan à droite -->
                 <div class="footer-bottom">
                     <span>© 2026 Éclat Studio — Tous droits réservés.</span>
                     <span>Un style qui vous ressemble.</span>
@@ -265,7 +308,8 @@
             </div>
         </footer>
 
-
+        <!-- JavaScript : menu mobile et formulaire -->
         <script src="script.js"></script>
     </body>
 </html>
+
