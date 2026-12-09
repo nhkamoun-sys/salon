@@ -1,6 +1,11 @@
 /* Éclat Studio : feuille de style courte (Flexbox + Grid) */
 :root{--cream:#f7f2ec;--paper:#fffdf9;--ink:#29231f;--muted:#786f68;--rose:#b77d70;--line:#e8ded4;--dark:#29231f;--serif:'Playfair Display',serif;--sans:'DM Sans',sans-serif}
 
+/*id*/
+#galerie{
+    scroll-margin-top:90px;
+}
+
 /* Base */
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
